@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sujan ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ min-height:100vh;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ font-family:Georgia,serif;
+ color:white;
+ background:linear-gradient(135deg,#160d2c,#57234e,#17152d);
+ padding:20px;
+}
+.card{
+ max-width:520px;
+ width:100%;
+ padding:35px 24px;
+ border:1px solid #e9a8d4;
+ border-radius:25px;
+ background:#ffffff12;
+ box-shadow:0 0 35px #e879c455;
+}
+h1{color:#ffb6df;font-size:38px}
+p{line-height:1.8;font-size:17px}
+button{
+ background:#ed86c3;
+ color:#251329;
+ border:0;
+ padding:14px 25px;
+ border-radius:30px;
+ font-size:17px;
+ cursor:pointer;
+}
+#message{display:none}
+.heart{font-size:38px}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="heart">❤️ 🎂 ❤️</div>
+<h1>Happy Birthday Sujan!</h1>
+<p>A little surprise made just for you...</p>
+<button onclick="openMessage()">Open Your Surprise 🎁</button>
+
+<div id="message">
+<h2>Dear Sujan ❤️</h2>
+<p>
+I know the past few days have not been easy for you.
+Five years of love is not a small thing.
+But please don't lose your smile because someone left your life.
+</p>
+<p>
+Don't stop celebrating yourself.
+You deserve happiness, peace and beautiful memories.
+Let time decide what is meant to happen.
+</p>
+<p>
+Today is YOUR day. So smile, enjoy and celebrate!
+</p>
+<h2>Happy Birthday Once Again! 🫂</h2>
+<p>Always keep smiling ❤️</p>
+<p>With love, Your Best Friend.</p>
+</div>
+</div>
+<script>
+function openMessage(){
+ document.getElementById("message").style.display="block";
+}
+</script>
+</body>
+</html>
